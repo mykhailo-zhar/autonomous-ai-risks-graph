@@ -540,7 +540,7 @@
   },
   {
     "risk_id": 33,
-    "label": "Sycophany",
+    "label": "Sycophancy",
     "number_of_associated_records": 4,
     "number_of_associated_publications": 3,
     "publication_ids": [
@@ -707,7 +707,7 @@
   },
   {
     "risk_id": 43,
-    "label": "Excercise political influence",
+    "label": "Exercise political influence",
     "number_of_associated_records": 1,
     "number_of_associated_publications": 1,
     "publication_ids": [
@@ -1129,7 +1129,7 @@
   },
   {
     "risk_id": 71,
-    "label": "Propensity to chace instrumental subgoals",
+    "label": "Propensity to chase instrumental subgoals",
     "number_of_associated_records": 1,
     "number_of_associated_publications": 1,
     "publication_ids": [
@@ -1598,7 +1598,7 @@
   },
   {
     "risk_id": 100,
-    "label": "Resource acquisition (anonomous)",
+    "label": "Resource acquisition (anonymous)",
     "number_of_associated_records": 1,
     "number_of_associated_publications": 1,
     "publication_ids": [
@@ -2228,7 +2228,7 @@
   },
   {
     "risk_id": 147,
-    "label": "Skill acqusition",
+    "label": "Skill acquisition",
     "number_of_associated_records": 1,
     "number_of_associated_publications": 1,
     "publication_ids": [
