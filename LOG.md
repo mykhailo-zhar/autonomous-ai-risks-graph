@@ -124,3 +124,11 @@ Added `notebooks/4-report.ipynb`. It reads `risk/mentions.csv`, `risk/ev_titles.
 ## 2026-11-28 18:34
 
 `notebooks/4-report.ipynb` now summarizes the risk counts. It prints the average number of distinct risks per evidence id, then sorts risks by mention records and by publication count. For each ordering it prints the median, mode, and 25th and 75th percentiles, and draws the first ten risks with matplotlib. `matplotlib` was added to `pyproject.toml` and `requirements.txt`.
+
+## 2026-11-28 20:26
+
+`notebooks/4-report.ipynb` adds two bar charts. One groups risks by how many evidence ids mention them. The other groups risks by how many publications mention them. The bar height is the number of risks in that group.
+
+## 2026-11-28 20:50
+
+The two distribution charts in `notebooks/4-report.ipynb` are pie charts. Frequencies of 1, 2, and 3 stay separate. Every frequency above 3 is one Other slice.
