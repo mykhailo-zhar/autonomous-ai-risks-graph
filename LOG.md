@@ -116,3 +116,7 @@ Added a search box and a multi-select for risks. The option text is the risk id 
 ## 2026-11-25 12:05
 
 `extract.ipynb` leaves `RISK_ID` 0 and the label `NOT CODED` out of `risk/mentions.csv`. Three rows were dropped: `22.04.00`, `34.03.00`, and `46.03.02`. The source TSVs are unchanged. Rebuilt the JSON from the new mentions: 348 mention rows and 201 risks.
+
+## 2026-11-28 15:37
+
+Added `notebooks/4-report.ipynb`. It reads `risk/mentions.csv`, `risk/ev_titles.csv`, and `risk/studies.tsv` and prints counts with the related risk ids, evidence ids, and publication ids. It writes no files.
