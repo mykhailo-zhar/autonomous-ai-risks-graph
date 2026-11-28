@@ -116,3 +116,27 @@ Added a search box and a multi-select for risks. The option text is the risk id 
 ## 2026-11-25 12:05
 
 `extract.ipynb` leaves `RISK_ID` 0 and the label `NOT CODED` out of `risk/mentions.csv`. Three rows were dropped: `22.04.00`, `34.03.00`, and `46.03.02`. The source TSVs are unchanged. Rebuilt the JSON from the new mentions: 348 mention rows and 201 risks.
+
+## 2026-11-28 15:37
+
+Added `notebooks/4-report.ipynb`. It reads `risk/mentions.csv`, `risk/ev_titles.csv`, and `risk/studies.tsv` and prints counts with the related risk ids, evidence ids, and publication ids. It writes no files.
+
+## 2026-11-28 18:34
+
+`notebooks/4-report.ipynb` now summarizes the risk counts. It prints the average number of distinct risks per evidence id, then sorts risks by mention records and by publication count. For each ordering it prints the median, mode, and 25th and 75th percentiles, and draws the first ten risks with matplotlib. `matplotlib` was added to `pyproject.toml` and `requirements.txt`.
+
+## 2026-11-28 20:26
+
+`notebooks/4-report.ipynb` adds two bar charts. One groups risks by how many evidence ids mention them. The other groups risks by how many publications mention them. The bar height is the number of risks in that group.
+
+## 2026-11-28 20:50
+
+The two distribution charts in `notebooks/4-report.ipynb` are pie charts. Frequencies of 1, 2, and 3 stay separate. Every frequency above 3 is one Other slice.
+
+## 2026-11-28 21:45
+
+Added a footer under the graph and the filter panel. It links to https://github.com/mykhailo-zhar/autonomous-ai-risks-graph.
+
+## 2026-11-28 21:48
+
+The footer link now shows the GitHub mark and the username `mykhailo-zhar`. The address is still the repository.

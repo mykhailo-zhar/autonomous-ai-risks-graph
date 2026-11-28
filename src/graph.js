@@ -84,7 +84,10 @@ function fillRiskOptions(risks, evidence, publicationIds, evidenceIds) {
     for (const risk of risks) allowed.add(String(risk.risk_id));
   } else {
     for (const item of evidence) {
-      if (publicationIds.size && !publicationIds.has(String(item.publication_id)))
+      if (
+        publicationIds.size &&
+        !publicationIds.has(String(item.publication_id))
+      )
         continue;
       if (evidenceIds.size && !evidenceIds.has(item.ev_id)) continue;
       for (const riskId of item.risks) allowed.add(String(riskId));
@@ -136,10 +139,7 @@ function draw(risks, evidence, publications) {
   const visiblePublications = publications.filter((publication) => {
     const id = String(publication.publication_id);
     if (publicationIds.size && !publicationIds.has(id)) return false;
-    if (
-      (evidenceIds.size || riskFilter.size) &&
-      !visiblePublicationIds.has(id)
-    )
+    if ((evidenceIds.size || riskFilter.size) && !visiblePublicationIds.has(id))
       return false;
     return true;
   });
@@ -162,7 +162,7 @@ function draw(risks, evidence, publications) {
       id: `pub:${publication.publication_id}`,
       label: `${publication.publication_id}. ${publication.title}`,
       shape: "triangle",
-      size: publication.number_of_associated_risks,
+      size: publication.number_of_associated_risks / 2 + 5,
       color: { background: "#22c55e", border: "#15803d" },
       title: [
         `${publication.publication_id}. ${publication.title}`,
@@ -182,7 +182,7 @@ function draw(risks, evidence, publications) {
       id: `ev:${item.ev_id}`,
       label: item.ev_id,
       shape: "square",
-      size: item.number_of_associated_risks + 2,
+      size: item.number_of_associated_risks + 3,
       color: { background: "#a855f7", border: "#6b21a8" },
       title: [
         item.ev_id,
@@ -195,7 +195,7 @@ function draw(risks, evidence, publications) {
         id: `risk:${riskId}`,
         label: risk.label,
         shape: "dot",
-        value: risk.number_of_associated_records + 3,
+        value: risk.number_of_associated_records + 7,
         title: [
           risk.label,
           countLabelInline(
