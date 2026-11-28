@@ -120,3 +120,7 @@ Added a search box and a multi-select for risks. The option text is the risk id 
 ## 2026-11-28 15:37
 
 Added `notebooks/4-report.ipynb`. It reads `risk/mentions.csv`, `risk/ev_titles.csv`, and `risk/studies.tsv` and prints counts with the related risk ids, evidence ids, and publication ids. It writes no files.
+
+## 2026-11-28 18:34
+
+`notebooks/4-report.ipynb` now summarizes the risk counts. It prints the average number of distinct risks per evidence id, then sorts risks by mention records and by publication count. For each ordering it prints the median, mode, and 25th and 75th percentiles, and draws the first ten risks with matplotlib. `matplotlib` was added to `pyproject.toml` and `requirements.txt`.
