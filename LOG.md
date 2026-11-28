@@ -132,3 +132,11 @@ Added `notebooks/4-report.ipynb`. It reads `risk/mentions.csv`, `risk/ev_titles.
 ## 2026-11-28 20:50
 
 The two distribution charts in `notebooks/4-report.ipynb` are pie charts. Frequencies of 1, 2, and 3 stay separate. Every frequency above 3 is one Other slice.
+
+## 2026-11-28 21:45
+
+Added a footer under the graph and the filter panel. It links to https://github.com/mykhailo-zhar/autonomous-ai-risks-graph.
+
+## 2026-11-28 21:48
+
+The footer link now shows the GitHub mark and the username `mykhailo-zhar`. The address is still the repository.
