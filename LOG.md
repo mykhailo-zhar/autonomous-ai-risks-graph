@@ -140,3 +140,7 @@ Added a footer under the graph and the filter panel. It links to https://github.
 ## 2026-11-28 21:48
 
 The footer link now shows the GitHub mark and the username `mykhailo-zhar`. The address is still the repository.
+
+## 2026-12-12 10:59
+
+On screens up to 720px wide, the filter panel sits under the graph instead of beside it. The lists are shorter and the panel scrolls.
